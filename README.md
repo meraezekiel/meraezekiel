@@ -4,11 +4,11 @@
 
 **Full-stack developer · Web & mobile apps with Next.js, React Native and Supabase**
 
-[Portfolio](https://johnlouieantoque.vercel.app/) · [GitHub](https://github.com/meraezekiel)
+[Portfolio](https://johnlouieantoque.vercel.app/) · [EarthTrack](https://earthtrack.io/) · [GitHub](https://github.com/meraezekiel)
 
 </div>
 
-I'm a full-stack developer from the Philippines, currently at **EarthTrack**. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and Supabase (Postgres) behind them. I keep business rules in the database and test with Playwright.
+I'm a full-stack developer from the Philippines, currently at [**EarthTrack**](https://earthtrack.io/). I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and Supabase (Postgres) behind them. I keep business rules in the database and test with Playwright.
 
 ## Projects
 
