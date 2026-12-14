@@ -8,7 +8,7 @@
 
 </div>
 
-I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (Jul 2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and NestJS and Supabase (Postgres) on the backend. I keep business rules in the database and test with Playwright.
+I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (Jul 2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and NestJS and Supabase (Postgres) on the backend. I keep business rules in the database and test with Playwright. I work with AI coding agents every day (Claude Code, MCP servers, custom skills and agent workflows), and I review and test everything that ships.
 
 ## At EarthTrack · Jul 2024 – Dec 2026
 
@@ -52,5 +52,7 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,postgres,supabase,aws,docker,vercel,jest,cypress,git,githubactions&perline=12" alt="Node.js, NestJS, FastAPI, PostgreSQL, Supabase, AWS, Docker, Vercel, Jest, Cypress, Git, GitHub Actions" />
 </p>
+
+AI tooling: Claude Code · Claude API · OpenAI API · MCP
 
 Also: Expo / React Native · TypeORM · TanStack Query · Nx · Storybook · Playwright · Vitest · Zustand · Yjs
