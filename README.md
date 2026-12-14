@@ -12,7 +12,7 @@ I'm a full-stack developer from the Philippines, most recently at [**EarthTrack*
 
 Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory platform. About 2,200 commits across the backend, the web portal and the mobile app. The code is private; this is what I built:
 
-- **Backend (NestJS · TypeORM · PostgreSQL · AWS):** outbound and transfer orders, where the receiving warehouse accepts or rejects; stocktake exception tracking; a smart-insights dashboard API; an inventory coverage and forecast engine; role-based data scoping on inventory, tags, documents and BOMs; offline stocktake replay; data exports; WAF login throttling.
+- **Backend (NestJS · TypeORM · PostgreSQL):** outbound and transfer orders, where the receiving warehouse accepts or rejects; stocktake exception tracking; a smart-insights dashboard API; an inventory coverage and forecast engine; role-based data scoping on inventory, tags, documents and BOMs; offline stocktake replay; data exports; login throttling. Also traced data-sync issues through the server logs on AWS EC2.
 - **Web portal (Next.js · React · MUI · TanStack Query):** outbound order screens, stocktake plans and exceptions, the insights dashboard with severity tiles and reply threads, consumption trend charts and KPI cards, BOM and location inventory pages.
 - **Mobile app (React Native · Redux):** checkout with recommended locations and FEFO expiry hints, order creation at checkout (online and offline), RFID tag scanning, stocktake assignments, and outbound and inbound order screens.
 - **Earlier front-end monorepo (Nx · Next.js · Redux):** UI features and fixes from Aug 2024 to Oct 2025.
@@ -56,7 +56,7 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
   <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,redux,materialui,html,css,sass,tailwind,vite&perline=12" alt="TypeScript, JavaScript, Python, React, Next.js, Redux, MUI, HTML, CSS, Sass, Tailwind, Vite" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,postgres,supabase,aws,docker,vercel,jest,cypress,git,githubactions&perline=12" alt="Node.js, NestJS, FastAPI, PostgreSQL, Supabase, AWS, Docker, Vercel, Jest, Cypress, Git, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,postgres,supabase,docker,vercel,jest,cypress,git,githubactions&perline=12" alt="Node.js, NestJS, FastAPI, PostgreSQL, Supabase, Docker, Vercel, Jest, Cypress, Git, GitHub Actions" />
 </p>
 
 AI tooling: Claude Code · Claude API · OpenAI API · MCP
