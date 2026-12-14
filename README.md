@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi, I'm John Louie Antoque 👋
-
-**Full-stack developer · Web & mobile apps with Next.js, React Native and Supabase**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="John Louie Antoque, Full-Stack Developer: Web, Mobile, AI-native" width="100%"></picture>
 
 [Portfolio](https://johnlouieantoque.vercel.app/) · [EarthTrack](https://earthtrack.io/) · [GitHub](https://github.com/meraezekiel)
 
@@ -22,13 +20,21 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
 
 ## Projects
 
-| Project | What it is | Stack | Live |
-|---|---|---|---|
-| [**posv2**](https://github.com/meraezekiel/posv2) | Offline-first point-of-sale app for small shops: selling, receipts, inventory, credit (utang) tracking, end-of-day reports, cloud sync | Expo · React Native · Supabase | [Demo](https://dashboard-one-delta-25.vercel.app) |
-| [**barbershop-booking-system**](https://github.com/meraezekiel/barbershop-booking-system) | Online booking for a barbershop, with time slots, booking codes, cancellations and an admin schedule. Double bookings are impossible at the database level | Next.js · Supabase Postgres · Playwright | [Demo](https://barbershop-booking-system-ruby.vercel.app) |
-| [**kalendario-studio**](https://github.com/meraezekiel/kalendario-studio) | Browser-based calendar design studio: design, customise and export printable calendars, with offline storage and sync | Next.js · Supabase · Yjs · Zustand | [Demo](https://kalendario-studio.vercel.app) |
-| [**qr-code-generator**](https://github.com/meraezekiel/qr-code-generator) | Styled QR codes with colors and logos, PNG/PDF export | React · Vite · Supabase | [Demo](https://qr-code-generator-rho-cyan.vercel.app) |
-| [**portfolio**](https://github.com/meraezekiel/portfolio) | My personal portfolio website | React · SCSS · GSAP | [Visit](https://johnlouieantoque.vercel.app/) |
+<p align="center">
+<a href="https://github.com/meraezekiel/posv2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-posv2-dark.svg"><img src="assets/card-posv2-light.svg" alt="posv2: offline-first point-of-sale app (Expo, React Native, Supabase)" width="49%"></picture></a>
+<a href="https://github.com/meraezekiel/barbershop-booking-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-barbershop-dark.svg"><img src="assets/card-barbershop-light.svg" alt="barbershop-booking-system: online booking (Next.js, Postgres, Supabase)" width="49%"></picture></a>
+<a href="https://github.com/meraezekiel/kalendario-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kalendario-dark.svg"><img src="assets/card-kalendario-light.svg" alt="kalendario-studio: calendar design studio (Next.js, Yjs, Zustand)" width="49%"></picture></a>
+<a href="https://github.com/meraezekiel/qr-code-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-qr-dark.svg"><img src="assets/card-qr-light.svg" alt="qr-code-generator: styled QR codes (React, Vite)" width="49%"></picture></a>
+</p>
+
+<p align="center">
+<b>Live demos:</b>
+<a href="https://dashboard-one-delta-25.vercel.app">posv2</a> ·
+<a href="https://barbershop-booking-system-ruby.vercel.app">Barbershop booking</a> ·
+<a href="https://kalendario-studio.vercel.app">Kalendario Studio</a> ·
+<a href="https://qr-code-generator-rho-cyan.vercel.app">QR generator</a> ·
+<a href="https://johnlouieantoque.vercel.app/">Portfolio</a>
+</p>
 
 ## Recently shipped
 
