@@ -8,7 +8,7 @@
 
 </div>
 
-I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and Supabase (Postgres) behind them. I keep business rules in the database and test with Playwright.
+I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (Jul 2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and Supabase (Postgres) behind them. I keep business rules in the database and test with Playwright.
 
 ## Projects
 
