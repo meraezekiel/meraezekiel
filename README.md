@@ -4,8 +4,6 @@
 
 [Portfolio](https://johnlouieantoque.vercel.app/) · [EarthTrack](https://earthtrack.io/) · [GitHub](https://github.com/meraezekiel)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" alt="louie.ts: full-stack developer, Next.js, NestJS, React Native, Postgres, Supabase, Claude Code, MCP, agents, open to work" width="520"></picture>
-
 </div>
 
 I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (Jul 2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and NestJS and Supabase (Postgres) on the backend. I keep business rules in the database and test with Playwright. I work with AI coding agents every day (Claude Code, MCP servers, custom skills and agent workflows), and I review and test everything that ships.
