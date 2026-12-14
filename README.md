@@ -53,10 +53,10 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,redux,materialui,html,css,sass,tailwind,vite&perline=12" alt="TypeScript, JavaScript, Python, React, Next.js, Redux, MUI, HTML, CSS, Sass, Tailwind, Vite" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,materialui,html,css,sass,tailwind,vite&perline=12" alt="TypeScript, JavaScript, React, Next.js, Redux, MUI, HTML, CSS, Sass, Tailwind, Vite" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,fastapi,postgres,supabase,docker,vercel,jest,cypress,git,githubactions&perline=12" alt="Node.js, NestJS, FastAPI, PostgreSQL, Supabase, Docker, Vercel, Jest, Cypress, Git, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,supabase,vercel,jest,git,githubactions&perline=12" alt="Node.js, NestJS, PostgreSQL, Supabase, Vercel, Jest, Git, GitHub Actions" />
 </p>
 
 AI tooling: Claude Code · Claude API · OpenAI API · MCP
