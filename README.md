@@ -8,7 +8,7 @@
 
 </div>
 
-I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (Jul 2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and Supabase (Postgres) behind them. I keep business rules in the database and test with Playwright.
+I'm a full-stack developer from the Philippines, most recently at [**EarthTrack**](https://earthtrack.io/) (Jul 2024 – Dec 2026). Open to new opportunities. I build practical apps for small businesses: point-of-sale, booking and design tools. My stack is TypeScript end to end: Next.js on the web, Expo / React Native on mobile, and NestJS and Supabase (Postgres) on the backend. I keep business rules in the database and test with Playwright.
 
 ## Projects
 
@@ -40,7 +40,7 @@ I'm a full-stack developer from the Philippines, most recently at [**EarthTrack*
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,sass,tailwind,vite&perline=9" alt="TypeScript, JavaScript, React, Next.js, HTML, CSS, Sass, Tailwind, Vite" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,nodejs,vercel,git,github,githubactions,vscode&perline=9" alt="Supabase, PostgreSQL, Node.js, Vercel, Git, GitHub, GitHub Actions, VS Code" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,vercel,git,github,githubactions,vscode&perline=9" alt="Node.js, NestJS, Supabase, PostgreSQL, Vercel, Git, GitHub, GitHub Actions, VS Code" />
 </p>
 
 Also: Expo / React Native · Playwright · Vitest · Zustand · Yjs
