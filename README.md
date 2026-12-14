@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner2-dark.svg"><img src="assets/banner2-light.svg" alt="John Louie Antoque, Full-Stack Developer: Web, Mobile, AI-native" width="100%"></picture>
 
-[Portfolio](https://johnlouieantoque.vercel.app/) · [EarthTrack](https://earthtrack.io/) · [GitHub](https://github.com/meraezekiel)
+[Portfolio](https://johnlouieantoque.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/john-louie-antoque-b86995244/) · [EarthTrack](https://earthtrack.io/) · [GitHub](https://github.com/meraezekiel)
 
 </div>
 
