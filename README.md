@@ -29,8 +29,7 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
 
 <p align="center">
 <b>Live demos:</b>
-<a href="https://dashboard-one-delta-25.vercel.app">posv2</a> ·
-<a href="https://barbershop-booking-system-ruby.vercel.app">Barbershop booking</a> ·
+<a href="https://meraezekiel-barbershop.vercel.app">Barbershop booking</a> ·
 <a href="https://kalendario-studio.vercel.app">Kalendario Studio</a> ·
 <a href="https://qr-code-generator-rho-cyan.vercel.app">QR generator</a> ·
 <a href="https://johnlouieantoque.vercel.app/">Portfolio</a>
