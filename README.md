@@ -40,11 +40,11 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
 <!-- activity:start -->
 | Repo | Latest commit | Date |
 |---|---|---|
-| [posv2](https://github.com/meraezekiel/posv2) | [Add typecheck, dash, update and build:apk scripts](https://github.com/meraezekiel/posv2/commit/093b45a767b3990a2857e21a08ce37a7bec57b92) | 2026-12-10 |
+| [posv2](https://github.com/meraezekiel/posv2) | [License: copyright John Louie Antoque](https://github.com/meraezekiel/posv2/commit/7ec890debc91a6947e2e62dd7f2cbae35329ffb8) | 2026-12-14 |
+| [portfolio](https://github.com/meraezekiel/portfolio) | [Rewrite README: features, stack, screenshot, setup](https://github.com/meraezekiel/portfolio/commit/ff5c7c0ba877d705acca7cc58b1f9df516794bfa) | 2026-12-14 |
+| [qr-code-generator](https://github.com/meraezekiel/qr-code-generator) | [Rewrite README: features, stack, screenshot, setup](https://github.com/meraezekiel/qr-code-generator/commit/9e01d977acad61a594987132615f97d24c44b82b) | 2026-12-14 |
+| [kalendario-studio](https://github.com/meraezekiel/kalendario-studio) | [Rewrite README: features, stack, screenshot, setup](https://github.com/meraezekiel/kalendario-studio/commit/1d526497a1caee7b08f40fcfdebfe0025890ba4f) | 2026-12-14 |
 | [barbershop-booking-system](https://github.com/meraezekiel/barbershop-booking-system) | [BUILDREPORT: add time spent vs the 2-hour limit](https://github.com/meraezekiel/barbershop-booking-system/commit/261587fb65c29ed3ca2e2faabe0e971ceb6a9558) | 2026-11-25 |
-| [portfolio](https://github.com/meraezekiel/portfolio) | [Show "Email copied" on the link that was tapped](https://github.com/meraezekiel/portfolio/commit/4123d0ed6f1ecb5f8993d2bec2ee2e1a39199bd4) | 2026-11-14 |
-| [kalendario-studio](https://github.com/meraezekiel/kalendario-studio) | [Print only the print area, so extensions' elements can't make Chrome ...](https://github.com/meraezekiel/kalendario-studio/commit/23f9ca561092f65aec66321f852850364bdb5597) | 2026-10-25 |
-| [qr-code-generator](https://github.com/meraezekiel/qr-code-generator) | [fix download functionality on pdf](https://github.com/meraezekiel/qr-code-generator/commit/ab887ccfa37e2c7633a6ca6b34dbcdd40ecce9b7) | 2026-05-26 |
 <!-- activity:end -->
 
 <sub>Updated daily by a GitHub Action.</sub>
