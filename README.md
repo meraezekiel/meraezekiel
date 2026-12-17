@@ -40,6 +40,7 @@ Full-stack developer on [EarthTrack](https://earthtrack.io/)'s RFID inventory pl
 <!-- activity:start -->
 | Repo | Latest commit | Date |
 |---|---|---|
+| [philmer-releases](https://github.com/meraezekiel/philmer-releases) | [Downloads page](https://github.com/meraezekiel/philmer-releases/commit/aff99348211ea3baaf7dbcfefb6d99ccb5a3470e) | 2026-12-17 |
 | [posv2](https://github.com/meraezekiel/posv2) | [License: copyright John Louie Antoque](https://github.com/meraezekiel/posv2/commit/7ec890debc91a6947e2e62dd7f2cbae35329ffb8) | 2026-12-14 |
 | [portfolio](https://github.com/meraezekiel/portfolio) | [Rewrite README: features, stack, screenshot, setup](https://github.com/meraezekiel/portfolio/commit/ff5c7c0ba877d705acca7cc58b1f9df516794bfa) | 2026-12-14 |
 | [qr-code-generator](https://github.com/meraezekiel/qr-code-generator) | [Rewrite README: features, stack, screenshot, setup](https://github.com/meraezekiel/qr-code-generator/commit/9e01d977acad61a594987132615f97d24c44b82b) | 2026-12-14 |
